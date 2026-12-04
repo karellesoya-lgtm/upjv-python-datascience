@@ -19,6 +19,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD4](td04_enonce.ipynb) | fonctions et Numpy |✅: |
 | [TD5](td05_enonce.ipynb) | Matplolib,dictionnaires et Pandas|✅|
 | [TD06](td06_enonce.ipynb)| logique, flux de contrôle et boucle| ✅
+| [TD07](td06_enonce.ipynb)| logique, flux de contrôle et boucle| ✅
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
